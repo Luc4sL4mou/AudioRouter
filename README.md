@@ -10,6 +10,22 @@ As escolhas são lembradas e reaplicadas automaticamente.
 - As rotas são salvas em JSON por nome de executável e reaplicadas ao abrir o app e ao conectar/desconectar dispositivos.
 - Menu de contexto da bandeja (clique direito): **Iniciar com o Windows** e **Sair**.
 
+## Veja em ação
+
+O flyout em ação: os **peak meters** (barras finas sob cada slider) acompanham o som de cada aplicativo em tempo real, e cada app tem o seu próprio seletor de dispositivo de saída.
+
+<p align="center">
+  <img src="docs/demo-flyout.gif" alt="Flyout do AudioRouter com peak meters em tempo real" width="360">
+</p>
+
+O flyout segue o tema do Windows, escuro ou claro:
+
+<p align="center">
+  <img src="docs/screenshot-escuro.png" alt="AudioRouter no tema escuro" width="320">
+  &nbsp;&nbsp;
+  <img src="docs/screenshot-claro.png" alt="AudioRouter no tema claro" width="320">
+</p>
+
 ## Requisitos
 
 | Para | Precisa de |
